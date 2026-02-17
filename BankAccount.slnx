@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BankAccount/BankAccount.csproj" Id="1413ceef-f106-4142-a56a-d0ed457415d6" />
+  <Project Path="BankAccount2/BankAccount2.csproj" Id="752175c0-c410-4c5a-81c2-8be1543fe772" />
+  <Project Path="BankAccountWithStructure/BankAccountWithStructure.csproj" Id="7e83f13b-3d7d-492d-aadd-53bf913575f5" />
+</Solution>
